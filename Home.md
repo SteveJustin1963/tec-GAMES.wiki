@@ -6,7 +6,7 @@ Gigatron TTL has space invaders
 
 "at67
 80 subscribers
-An age old classic running on the Gigatron TTL.
+An age old classic running on the Gigatron TTL. https://gigatron.io/
 
 - Sound effects, game-play, balancing, levels/difficulty, saucer and Easter Egg are in.
 - Runs on ROM v3 or higher.
