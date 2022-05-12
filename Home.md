@@ -9,8 +9,8 @@ Gigatron TTL has space invaders
 An age old classic running on the Gigatron TTL.
 
 - Sound effects, game-play, balancing, levels/difficulty, saucer and Easter Egg are in.
-- Runs on ROMv3 or higher.
-- Runs at 60Hz in mode 2 100% of the time.
+- Runs on ROM v3 or higher.
+- Runs at 60 Hz in mode 2 100% of the time.
 - Replicates the Saucer scoring system except for the bug in the original code that only accesses 15 out of the 16 score values within the saucer score table.
 - So instead of counting 8, then 14, (15th shot hits saucer), you count 8 then 15 and 16th shot hits saucer for your fat 300 bonus points, (as was originally intended); from then on count 15 and shoot until the next level when it repeats over.
 - Rarely invaders will shoot through their buddies because they think they have a clear shot, I'm not going to fix this bug as that part of the code is small and efficient and will balloon out with IF statements for an obscure corner case.
@@ -25,9 +25,11 @@ Gigatron TTL Forums:
 - https://forum.gigatron.io/index.php
 
 Source code available at: 
-- https://github.com/at67/gigatron-rom/...
+- https://github.com/at67/gigatron-rom/tree/master/Contrib/at67
 - https://github.com/kervinck/gigatron-rom
-"
+
+
+
 
 
 
